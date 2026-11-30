@@ -1,8 +1,14 @@
 ca-certificates
+firmware-atheros
+firmware-brcm80211
 firmware-iwlwifi
+firmware-libertas
 firmware-linux-free
+firmware-mediatek
 firmware-misc-nonfree
 firmware-realtek
+firmware-ti-connectivity
+firmware-zd1211
 jq
 network-manager
 sudo
